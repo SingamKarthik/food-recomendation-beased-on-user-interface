@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Recipe Recommender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>🍽️ Smart Recipe Recommender</h1>
+    <div id="greeting">Hello, Guest!</div>
+  </header>
+
+  <main class="container">
+    <h2>Find Recipes Based on Your Preferences</h2>
+
+    <div class="filter-section">
+      <label for="cuisine">Choose Cuisine:</label>
+      <select id="cuisine">
+        <option value="any">Any</option>
+        <option value="Indian">Indian</option>
+        <option value="Italian">Italian</option>
+        <option value="Mexican">Mexican</option>
+        <option value="chinese">Chinese</option>
+      </select>
+
+      <label for="diet">Select Diet Type:</label>
+      <select id="diet">
+        <option value="any">Any</option>
+        <option value="Vegetarian">Vegetarian</option>
+        <option value="Non-Vegetarian">Non-Vegetarian</option>
+        <option value="Vegan">Vegan</option>
+      </select>
+
+      <label for="ingredient">Enter Ingredient:</label>
+      <input type="text" id="ingredient" placeholder="e.g. paneer, rice, cheese">
+
+      <button onclick="recommendRecipes()">Search Recipes</button>
+    </div>
+
+    <h3>Recommended Recipes:</h3>
+    <div id="results" class="recipe-results"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
